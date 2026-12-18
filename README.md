@@ -66,19 +66,19 @@ clean abstractions, and tooling that gets out of the way.
  
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Neo677&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=0A84FF&text_color=1D1D1F" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Neo677&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=0071E3&text_color=1D1D1D" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Neo677&hide_border=true&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=0A84FF&text_color=F5F5F7&icon_color=0A84FF" />
+    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Neo677&hide_border=true&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=0071E3&text_color=1D1D1F&icon_color=0071E3" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Neo677&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0A84FF&text_color=1D1D1F" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neo677&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0071E3&text_color=1D1D1D" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Neo677&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0A84FF&text_color=F5F5F7" />
+    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neo677&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0071E3&text_color=1D1D1F" />
   </picture>
 </p>
  
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Neo677&hide_border=true&background=00000000&ring=0A84FF&fire=FF375F&stroke=0A84FF&currStreakLabel=0A84FF&currStreakNum=1D1D1F" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Neo677&hide_border=true&background=00000000&ring=0071E3&fire=FF2D55&stroke=0071E3&currStreakLabel=0071E3&currStreakNum=1D1D1F" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Neo677&hide_border=true&background=00000000&ring=0A84FF&fire=FF375F&stroke=3A3A3C&currStreakLabel=0A84FF&currStreakNum=F5F5F7&sideNums=F5F5F7&sideLabels=F5F5F7&dates=A1A1A6" />
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Neo677&hide_border=true&background=00000000&ring=0071E3&fire=FF2D55&stroke=D2D2D7&currStreakLabel=0071E3&currStreakNum=1D1D1F&sideNums=1D1D1F&sideLabels=1D1D1F&dates=6E6E73" />
   </picture>
 </p>
  
